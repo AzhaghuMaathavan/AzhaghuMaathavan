@@ -63,8 +63,8 @@ Technology strategy, connected infrastructure, and practical automation that hel
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://sakalyadental.shyxon.com"><img src="https://shyxon.com/projects/sakalya-dental-720.webp" alt="Sakalya Dental" width="100%"/></a><br/>
-      <b><a href="https://sakalyadental.shyxon.com">Sakalya Dental</a></b><br/>
+      <a href="https://cmdental.shyxon.com"><img src="https://shyxon.com/projects/cm-dental-720.webp" alt="CM Dental Care" width="100%"/></a><br/>
+      <b><a href="https://cmdental.shyxon.com">CM Dental Care</a></b><br/>
       Dental clinic website presenting treatments, clinic information, and appointment enquiries.<br/>
       <sub>Dental care</sub>
     </td>
